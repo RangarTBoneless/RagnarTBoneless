@@ -19,7 +19,9 @@ Connect with me!
 
 My Facebook: (https://www.facebook.com/csaplar.tibor/?via=u42fff82) • My Scrimba profile: (https://scrimba.com/?via=u42fff82) • My Favorite Scrimba Course: (https://scrimba.com/fullstack-path-c0fullstack?via=u42fff82)• I Built This on Scrimba: https://roaring-tulumba-800479.netlify.app/?via=u42fff82 • My personal website: https://regal-croissant-6cd9e1.netlify.app/?via=u42fff82
 
-20% Discount off Scrimba
+20% Discount off Scrimba on this link: 
+https://scrimba.com/?via=u42fff82
+
 
 📊 GitHub Stats
 GitHub Streak
